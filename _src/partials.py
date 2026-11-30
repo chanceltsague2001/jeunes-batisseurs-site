@@ -97,7 +97,7 @@ def page(title, desc, body, active='', solid=False):
 <meta property="og:image" content="assets/img/p10.jpg">
 <link rel="icon" href="assets/img/mark-color.png">
 <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('is-in')})},4000)</script>
+<script>document.documentElement.classList.add('js');setTimeout(function(){{document.querySelectorAll('[data-reveal]').forEach(function(e){{e.classList.add('is-in')}})}},4000)</script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
