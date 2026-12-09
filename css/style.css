@@ -381,3 +381,178 @@ p{margin:0}
 .capture .wa-float{display:none!important}
 .info-card .row svg{width:22px;height:22px;flex:none;color:#58B7E6;margin-top:4px}
 .page-hero .lead{color:rgba(255,255,255,.75)}
+
+/* =========================================================
+   Galerie — carrousel rond 3D
+   Adaptation sans dépendance du composant RoundCarousel (OriginKit, preset « base »)
+   Réglages modifiables via les attributs data-* de .rc (voir _src/build.py)
+   ========================================================= */
+.projects.dark{background:var(--charcoal);overflow:hidden}
+.projects.dark .h2{color:#fff}
+.projects.dark .chip{background:transparent;border-color:rgba(255,255,255,.22);color:rgba(255,255,255,.8)}
+.projects.dark .chip.active,.projects.dark .chip:hover{background:#fff;border-color:#fff;color:var(--charcoal)}
+.rc{--rc-w:300px;--rc-h:300px;--rc-r:22px;--rc-dim:.71;position:relative;margin-top:24px;user-select:none;-webkit-user-select:none}
+.rc__stage{position:relative;height:calc(var(--rc-h) * 1.5);display:grid;place-items:center;perspective:3000px;cursor:grab;touch-action:pan-y;
+  /* fondu sur les bords, comme le fond du composant d'origine */
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%)}
+.rc.is-dragging .rc__stage{cursor:grabbing}
+.rc__ring{position:relative;width:var(--rc-w);height:var(--rc-h);transform-style:preserve-3d;will-change:transform;transition:opacity 300ms var(--ease-out)}
+.rc__ring.is-swapping{opacity:0}
+.rc__card{position:absolute;inset:0;padding:0;border:0;background:none;cursor:inherit;transform-style:preserve-3d;-webkit-tap-highlight-color:transparent}
+.rc__card:focus-visible{outline:none}
+.rc__card:focus-visible .rc__face--front{box-shadow:0 0 0 3px var(--blue)}
+.rc__face{position:absolute;inset:0;border-radius:var(--rc-r);overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--steel)}
+.rc__face img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.rc__face--front{box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.rc__face--front::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);pointer-events:none}
+/* face intérieure : image en miroir, assombrie */
+.rc__face--back{transform:rotateY(180deg)}
+.rc__face--back img{transform:scaleX(-1)}
+.rc__face--back::after{content:"";position:absolute;inset:0;background:#05090d;opacity:var(--rc-dim)}
+.rc__card.is-front .rc__face--front{box-shadow:0 0 0 2px var(--blue),0 30px 60px -24px rgba(21,148,212,.45)}
+.rc__bar{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:8px;padding-top:24px;border-top:1px solid var(--line-dark)}
+.rc__cap small{display:block;font:600 11px/1 var(--f-head);letter-spacing:.16em;text-transform:uppercase;color:#7CC8EE;margin-bottom:8px}
+.rc__cap b{font:700 22px/1.25 var(--f-head);color:#fff}
+.rc__nav{display:flex;align-items:center;gap:10px}
+.rc__count{font:600 14px/1 var(--f-head);color:rgba(255,255,255,.55);margin-right:8px;font-variant-numeric:tabular-nums}
+.rc__btn{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;transition:all var(--d-base) var(--ease-out)}
+.rc__btn:hover{background:#fff;color:var(--charcoal);border-color:#fff}
+.rc__btn svg{width:20px;height:20px}
+.rc__hint{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:20px;font:500 13px/1 var(--f-head);color:rgba(255,255,255,.45)}
+.rc__hint svg{width:14px;height:14px}
+@media (max-width:767px){
+  .rc__cap b{font-size:17px}
+  .rc__btn{width:42px;height:42px}
+  .rc__count{display:none}
+}
+
+/* =========================================================
+   Bouton néon — adaptation du « Neon Glow Button » d'OriginKit (preset « base »)
+   6 anneaux en dégradé conique qui tournent en sens contraires ; tourbillon au survol, « charge » au focus clavier
+   Réservé au bouton principal : « Demander un devis » / « Envoyer ma demande »
+   ========================================================= */
+/* Structure : .neon (6 anneaux <i>) + .neon__core (fond sombre) + .neon__label (texte).
+   Chaque anneau est un calque arrondi, flouté, qui découpe un grand dégradé conique en rotation ;
+   les anneaux pairs tournent dans l'autre sens. Couleur du halo : #00FFEE (preset OriginKit) + bleu de la marque. */
+.btn--neon{--bg:transparent;--fg:#fff;--core:#0F0F10;--glow:#00FFEE;--glow-2:var(--blue);
+  position:relative;isolation:isolate;overflow:visible;border:0;border-radius:999px;padding:0 34px;
+  font:600 14px/1 var(--f-head);letter-spacing:.12em;text-transform:uppercase;
+  box-shadow:0 0 22px -4px rgba(0,255,238,.55),0 0 60px -10px rgba(21,148,212,.6);
+  transition:box-shadow 500ms var(--ease-out),transform var(--d-base) var(--ease-out)}
+.btn--neon .neon{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-2}
+.btn--neon .neon i{--k:0;--b:0px;--o:1;position:absolute;inset:calc(var(--k) * -1px);border-radius:999px;overflow:hidden;filter:blur(var(--b));opacity:var(--o)}
+.btn--neon .neon i::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;margin:-450px 0 0 -450px;
+  background:conic-gradient(from 0deg,transparent 0deg,var(--glow) 40deg,#E9FFFD 58deg,var(--glow) 76deg,transparent 130deg,transparent 180deg,var(--glow-2) 220deg,#7CC8EE 238deg,var(--glow-2) 256deg,transparent 310deg);
+  animation:neonSpin 6s linear infinite;rotate:0deg;transition:rotate 1.4s cubic-bezier(.65,0,.35,1)}
+.btn--neon .neon i:nth-child(even)::before{animation-direction:reverse}
+.btn--neon .neon i:nth-child(1){--k:1;--b:0px}
+.btn--neon .neon i:nth-child(2){--k:2;--b:1px}
+.btn--neon .neon i:nth-child(3){--k:3;--b:3px;--o:.9}
+.btn--neon .neon i:nth-child(4){--k:6;--b:7px;--o:.75}
+.btn--neon .neon i:nth-child(5){--k:10;--b:14px;--o:.6}
+.btn--neon .neon i:nth-child(6){--k:16;--b:26px;--o:.45}
+.btn--neon .neon i:nth-child(2)::before{animation-duration:8s}
+.btn--neon .neon i:nth-child(3)::before{animation-duration:7s}
+.btn--neon .neon i:nth-child(4)::before{animation-duration:10s}
+.btn--neon .neon i:nth-child(5)::before{animation-duration:9s}
+.btn--neon .neon i:nth-child(6)::before{animation-duration:12s}
+.btn--neon .neon__core{position:absolute;inset:2px;border-radius:inherit;background:var(--core);z-index:-1;transition:background-color 400ms var(--ease-out)}
+.btn--neon .neon__label{position:relative;z-index:1;display:inline-flex;align-items:center;gap:12px;color:var(--fg);transition:color 400ms,text-shadow 400ms}
+@keyframes neonSpin{to{transform:rotate(360deg)}}
+/* survol : les anneaux tourbillonnent (un tour en plus, en sens contraires) */
+.btn--neon:hover,.btn--neon.is-hover{--bg:transparent;box-shadow:0 0 30px -2px rgba(0,255,238,.75),0 0 80px -8px rgba(21,148,212,.8)}
+.btn--neon:hover .neon i::before,.btn--neon.is-hover .neon i::before{rotate:360deg}
+.btn--neon:hover .neon i:nth-child(even)::before,.btn--neon.is-hover .neon i:nth-child(even)::before{rotate:-360deg}
+.btn--neon:hover .neon__core,.btn--neon.is-hover .neon__core{background:#0A1A22}
+.btn--neon:hover .neon__label{text-shadow:0 0 12px rgba(0,255,238,.8)}
+/* focus clavier : « charge » — plusieurs tours rapides et halo plus intense */
+.btn--neon:focus-visible{outline:none;box-shadow:0 0 0 2px #fff,0 0 40px 0 rgba(0,255,238,.85)}
+.btn--neon:focus-visible .neon i::before{rotate:1080deg;transition-duration:3s}
+.btn--neon:focus-visible .neon i:nth-child(even)::before{rotate:-1080deg}
+.btn--neon:focus-visible .neon i{filter:blur(var(--b)) brightness(1.35)}
+.btn--neon:active{transform:scale(.98)}
+.header .btn--neon{height:46px;padding:0 24px;font-size:12.5px}
+.hero__ctas .btn--neon{padding:0 36px}
+@media (prefers-reduced-motion:reduce){.btn--neon .neon i::before{animation:none;rotate:40deg}}
+
+/* ---------- Services : 7e carte (énergie solaire) sur toute la largeur de la dernière ligne ---------- */
+@media (min-width:1200px){
+  .services .grid-3>.card:last-child:nth-child(3n+1){grid-column:1/-1;display:grid;grid-template-columns:auto 1fr auto;column-gap:32px;align-items:center}
+  .services .grid-3>.card:last-child:nth-child(3n+1) .ic{margin:0}
+  .services .grid-3>.card:last-child:nth-child(3n+1) p{margin:6px 0 0}
+  .services .grid-3>.card:last-child:nth-child(3n+1) h3{margin:0}
+  .services .grid-3>.card:last-child:nth-child(3n+1) .link-arrow{grid-column:3;grid-row:1/3;margin-right:40px}
+  .services .grid-3>.card:last-child:nth-child(3n+1) .ic{grid-row:1/3}
+}
+@media (min-width:768px) and (max-width:1199px){.services .grid-3>.card:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* ---------- À propos : boutons ---------- */
+.about__btns{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px}
+
+/* ---------- Compteurs animés ---------- */
+.stats{position:relative;background:var(--blue);color:#fff;overflow:hidden;padding:72px 0}
+.stats::before{content:"";position:absolute;inset:0;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px);background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(ellipse at 80% 50%,#000,transparent 70%);mask-image:radial-gradient(ellipse at 80% 50%,#000,transparent 70%)}
+.stats ul{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))} /* toujours une seule rangée */
+.stats li{padding:8px 28px;border-left:1px solid rgba(255,255,255,.28)}
+.stats li:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font:800 clamp(44px,5vw,68px)/1 var(--f-head);letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stats small{display:block;margin-top:12px;font:600 15px/1.35 var(--f-head);color:rgba(255,255,255,.85)}
+
+/* ---------- Page Équipe ---------- */
+.team{background:var(--warm)}
+.team-grid{--cols:4;--gap:24px;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--gap)}
+.team-grid>.member{width:calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols))}
+.member{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden;display:flex;flex-direction:column;transition:transform var(--d-base) var(--ease-out),box-shadow var(--d-base) var(--ease-out)}
+.member:hover{transform:translateY(-6px);box-shadow:var(--sh-2)}
+.member__photo{position:relative;aspect-ratio:4/4.4;background:linear-gradient(160deg,var(--steel),var(--charcoal));overflow:hidden}
+.member__photo img{width:100%;height:100%;object-fit:cover}
+.member__ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:rgba(255,255,255,.16)}
+.member__ph svg{width:78%;height:auto;stroke-width:1.1;margin-bottom:-14%}
+.member__ph small{position:absolute;top:16px;left:16px;font:600 11px/1 var(--f-head);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);background:rgba(255,255,255,.08);padding:7px 10px;border-radius:6px}
+.member__ic{position:absolute;right:16px;bottom:16px;width:52px;height:52px;border-radius:14px;background:var(--blue);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(21,148,212,.8)}
+.member__ic svg{width:26px;height:26px}
+.member__body{padding:24px 24px 28px}
+.member__tag{font:600 11.5px/1 var(--f-head);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.member h3{font-size:21px;margin:10px 0 4px}
+.member__name{font:500 14px/1.4 var(--f-head);color:#8795A4;margin-bottom:12px}
+.member__body p:last-child{color:var(--ink-2);font-size:15px;line-height:1.55}
+.team-field .h2{color:#fff}
+.field-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:20px}
+.field-grid figure{margin:0;border-radius:var(--r-img);overflow:hidden;aspect-ratio:4/3.4}
+.field-grid figure:first-child{grid-row:span 1}
+.field-grid img{width:100%;height:100%;object-fit:cover}
+
+@media (max-width:1199px){
+  .team-grid{--cols:3}
+  .stats li{padding:8px 18px}
+}
+@media (max-width:899px){
+  .team-grid{--cols:2}
+  .field-grid{grid-template-columns:1fr 1fr}
+  .field-grid figure:first-child{grid-column:1/-1;aspect-ratio:16/9}
+}
+@media (max-width:767px){
+  .stats{padding:44px 0}
+  .stats .container{padding:0 12px}
+  .stats li{padding:2px 6px;text-align:center}
+  .stats li:first-child{padding-left:6px}
+  .stats b{font-size:clamp(22px,7.4vw,34px)}
+  .stats small{font-size:11px;margin-top:8px;line-height:1.25}
+  .team-grid{--gap:14px}
+  .member__body{padding:18px 16px 20px}
+  .member h3{font-size:17px}
+  .member__body p:last-child{font-size:14px}
+  .member__ic{width:42px;height:42px;right:12px;bottom:12px}
+  .member__ic svg{width:21px;height:21px}
+  .header .btn--neon{display:none}
+}
+@media (max-width:479px){
+  .team-grid{--cols:1}
+  .member{flex-direction:row}
+  .member__photo{flex:none;width:38%;aspect-ratio:auto;min-height:100%}
+  .member__ph small{top:auto;bottom:10px;left:10px;font-size:9.5px}
+  .member__ic{display:none}
+}
+@media (min-width:900px){.field-grid figure{aspect-ratio:auto;height:clamp(240px,26vw,380px)}}
+.cta .hero__ctas .btn--neon{opacity:1;animation:none}

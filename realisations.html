@@ -10,8 +10,8 @@
 <meta property="og:image" content="assets/img/p10.jpg">
 <link rel="icon" href="assets/img/mark-color.png">
 <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('is-in')})},4000)</script>
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('is-in')})},4000)</script>
 </head>
 <body id="top">
 
@@ -22,17 +22,17 @@
       <img src="assets/img/mark-white.png" alt="" width="58" height="44">
       <span class="txt"><b>LES JEUNES<br>BÂTISSEURS</b><small>CONCEPTIONS &amp; RÉALISATIONS</small></span>
     </a>
-    <nav class="nav" aria-label="Navigation principale"><a href="index.html" class="">Accueil</a><a href="index.html#services" class="">Services</a><a href="realisations.html" class="active">Réalisations</a><a href="index.html#apropos" class="">À propos</a><a href="contact.html" class="">Contact</a></nav>
+    <nav class="nav" aria-label="Navigation principale"><a href="index.html" class="">Accueil</a><a href="index.html#services" class="">Services</a><a href="realisations.html" class="active">Réalisations</a><a href="index.html#apropos" class="">À propos</a><a href="equipe.html" class="">Équipe</a><a href="contact.html" class="">Contact</a></nav>
     <div style="display:flex;gap:12px;align-items:center">
-      <a class="btn desk" href="contact.html">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--neon desk" href="contact.html" ><span class="neon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="neon__core" aria-hidden="true"></span><span class="neon__label">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
 </header>
 <div class="mobile-menu" role="dialog" aria-label="Menu">
-  <a class="m-link" href="index.html">Accueil<span>01</span></a><a class="m-link" href="index.html#services">Services<span>02</span></a><a class="m-link" href="realisations.html">Réalisations<span>03</span></a><a class="m-link" href="index.html#apropos">À propos<span>04</span></a><a class="m-link" href="contact.html">Contact<span>05</span></a>
+  <a class="m-link" href="index.html">Accueil<span>01</span></a><a class="m-link" href="index.html#services">Services<span>02</span></a><a class="m-link" href="realisations.html">Réalisations<span>03</span></a><a class="m-link" href="index.html#apropos">À propos<span>04</span></a><a class="m-link" href="equipe.html">Équipe<span>05</span></a><a class="m-link" href="contact.html">Contact<span>06</span></a>
   <div class="m-foot">
-    <a class="btn" href="contact.html">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn btn--neon " href="contact.html" ><span class="neon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="neon__core" aria-hidden="true"></span><span class="neon__label">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <a class="btn btn--wa" href="https://wa.me/237659256672"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.8-.9-.8.8a4 4 0 0 1-2.3-2.3l.8-.8-.9-1.8L9.5 9"/></svg> WhatsApp</a>
   </div>
 </div>
@@ -41,36 +41,131 @@
 <section class="page-hero"><div class="bg"><img src="assets/img/p31.jpg" alt=""></div><div class="container">
   <p class="crumbs"><a href="index.html">Accueil</a> / Réalisations</p>
   <h1>Nos réalisations</h1><p class="lead">Une sélection de chantiers en cours et d’ouvrages réalisés par nos équipes.</p></div></section>
-<section class="section projects"><div class="container">
+<section class="section projects dark"><div class="container">
   <div style="margin-bottom:40px"><div class="filters" role="tablist" data-reveal>
         <button class="chip active" data-filter="all">Tous</button><button class="chip" data-filter="livre">Réalisations</button>
         <button class="chip" data-filter="gros">Gros œuvre</button><button class="chip" data-filter="charpente">Charpente</button>
-        <button class="chip" data-filter="finitions">Finitions</button></div></div>
-  <div class="gallery" data-stagger="60"><figure class="tile feat" data-cat="livre" data-reveal tabindex="0"><img src="assets/img/p07.jpg" alt="Maison à étage — R+1" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre achevé</small><b>Maison à étage — R+1</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="livre" data-reveal tabindex="0"><img src="assets/img/p10.jpg" alt="Villa de plain-pied" loading="lazy">
-  <figcaption class="cap"><small>Toiture posée</small><b>Villa de plain-pied</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile tall" data-cat="livre" data-reveal tabindex="0"><img src="assets/img/p12.jpg" alt="Villa à arcades" loading="lazy">
-  <figcaption class="cap"><small>Réalisation</small><b>Villa à arcades</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="livre" data-reveal tabindex="0"><img src="assets/img/p03.jpg" alt="Villa à colonnes" loading="lazy">
-  <figcaption class="cap"><small>Réalisation</small><b>Villa à colonnes</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile wide" data-cat="charpente" data-reveal tabindex="0"><img src="assets/img/p09.jpg" alt="Charpente — vue d’ensemble" loading="lazy">
-  <figcaption class="cap"><small>Charpente & toiture</small><b>Charpente — vue d’ensemble</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="charpente" data-reveal tabindex="0"><img src="assets/img/p05.jpg" alt="Fermes de charpente" loading="lazy">
-  <figcaption class="cap"><small>Charpente & toiture</small><b>Fermes de charpente</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="charpente" data-reveal tabindex="0"><img src="assets/img/p18.jpg" alt="Couverture en tôle" loading="lazy">
-  <figcaption class="cap"><small>Charpente & toiture</small><b>Couverture en tôle</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile wide" data-cat="charpente" data-reveal tabindex="0"><img src="assets/img/p23.jpg" alt="Charpente en cours" loading="lazy">
-  <figcaption class="cap"><small>Charpente & toiture</small><b>Charpente en cours</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile wide" data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p11.jpg" alt="Plancher poutrelles-hourdis" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Plancher poutrelles-hourdis</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p17.jpg" alt="Hourdis en place" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Hourdis en place</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile tall" data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p02.jpg" alt="Coffrage de dalle" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Coffrage de dalle</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p01.jpg" alt="Élévation et coffrages" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Élévation et coffrages</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile wide" data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p06.jpg" alt="Chantier R+1" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Chantier R+1</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p15.jpg" alt="Semelles de fondation" loading="lazy">
-  <figcaption class="cap"><small>Fondations</small><b>Semelles de fondation</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p13.jpg" alt="Terrassement en pente" loading="lazy">
-  <figcaption class="cap"><small>Fondations</small><b>Terrassement en pente</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile wide" data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p21.jpg" alt="Poteaux en béton armé" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Poteaux en béton armé</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p04.jpg" alt="Ferraillage en hauteur" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Ferraillage en hauteur</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p24.jpg" alt="Poteaux et chaînages" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Poteaux et chaînages</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p27.jpg" alt="Arcades en construction" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Arcades en construction</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="gros" data-reveal tabindex="0"><img src="assets/img/p22.jpg" alt="Élévation des poteaux" loading="lazy">
-  <figcaption class="cap"><small>Gros œuvre</small><b>Élévation des poteaux</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="finitions" data-reveal tabindex="0"><img src="assets/img/p16.jpg" alt="Finitions intérieures" loading="lazy">
-  <figcaption class="cap"><small>Finitions</small><b>Finitions intérieures</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="finitions" data-reveal tabindex="0"><img src="assets/img/p26.jpg" alt="Pose de carrelage" loading="lazy">
-  <figcaption class="cap"><small>Finitions</small><b>Pose de carrelage</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="finitions" data-reveal tabindex="0"><img src="assets/img/p08.jpg" alt="Carrelage marbré" loading="lazy">
-  <figcaption class="cap"><small>Finitions</small><b>Carrelage marbré</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure><figure class="tile " data-cat="finitions" data-reveal tabindex="0"><img src="assets/img/p25.jpg" alt="Plan de travail maçonné" loading="lazy">
-  <figcaption class="cap"><small>Finitions</small><b>Plan de travail maçonné</b></figcaption><span class="zoom"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></figure></div></div></section>
+        <button class="chip" data-filter="finitions">Finitions</button><button class="chip" data-filter="solaire">Énergie solaire</button></div></div>
+  <div class="rc" data-rc data-width="300" data-height="300" data-spacing="3" data-speed="7" data-direction="right"
+      data-tilt="-7" data-radius="22" data-inner-dim="3.5" data-perspective="3000" data-drag="true" data-sensitivity="5" data-reveal="fade">
+      <div class="rc__stage" aria-roledescription="carrousel" aria-label="Galerie de nos chantiers"><div class="rc__ring">
+        <button type="button" class="rc__card" data-cat="livre" data-title="Maison à étage — R+1" data-tag="Gros œuvre achevé" aria-label="Agrandir : Maison à étage — R+1">
+          <span class="rc__face rc__face--front"><img src="assets/img/p07.jpg" alt="Maison à étage — R+1 — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p07.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="livre" data-title="Villa de plain-pied" data-tag="Toiture posée" aria-label="Agrandir : Villa de plain-pied">
+          <span class="rc__face rc__face--front"><img src="assets/img/p10.jpg" alt="Villa de plain-pied — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p10.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="livre" data-title="Villa à arcades" data-tag="Réalisation" aria-label="Agrandir : Villa à arcades">
+          <span class="rc__face rc__face--front"><img src="assets/img/p12.jpg" alt="Villa à arcades — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p12.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="livre" data-title="Villa à colonnes" data-tag="Réalisation" aria-label="Agrandir : Villa à colonnes">
+          <span class="rc__face rc__face--front"><img src="assets/img/p03.jpg" alt="Villa à colonnes — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p03.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="charpente" data-title="Charpente — vue d’ensemble" data-tag="Charpente & toiture" aria-label="Agrandir : Charpente — vue d’ensemble">
+          <span class="rc__face rc__face--front"><img src="assets/img/p09.jpg" alt="Charpente — vue d’ensemble — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p09.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="charpente" data-title="Fermes de charpente" data-tag="Charpente & toiture" aria-label="Agrandir : Fermes de charpente">
+          <span class="rc__face rc__face--front"><img src="assets/img/p05.jpg" alt="Fermes de charpente — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p05.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="charpente" data-title="Couverture en tôle" data-tag="Charpente & toiture" aria-label="Agrandir : Couverture en tôle">
+          <span class="rc__face rc__face--front"><img src="assets/img/p18.jpg" alt="Couverture en tôle — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p18.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="charpente" data-title="Charpente en cours" data-tag="Charpente & toiture" aria-label="Agrandir : Charpente en cours">
+          <span class="rc__face rc__face--front"><img src="assets/img/p23.jpg" alt="Charpente en cours — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p23.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Plancher poutrelles-hourdis" data-tag="Gros œuvre" aria-label="Agrandir : Plancher poutrelles-hourdis">
+          <span class="rc__face rc__face--front"><img src="assets/img/p11.jpg" alt="Plancher poutrelles-hourdis — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p11.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Hourdis en place" data-tag="Gros œuvre" aria-label="Agrandir : Hourdis en place">
+          <span class="rc__face rc__face--front"><img src="assets/img/p17.jpg" alt="Hourdis en place — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p17.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Coffrage de dalle" data-tag="Gros œuvre" aria-label="Agrandir : Coffrage de dalle">
+          <span class="rc__face rc__face--front"><img src="assets/img/p02.jpg" alt="Coffrage de dalle — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p02.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Élévation et coffrages" data-tag="Gros œuvre" aria-label="Agrandir : Élévation et coffrages">
+          <span class="rc__face rc__face--front"><img src="assets/img/p01.jpg" alt="Élévation et coffrages — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p01.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Chantier R+1" data-tag="Gros œuvre" aria-label="Agrandir : Chantier R+1">
+          <span class="rc__face rc__face--front"><img src="assets/img/p06.jpg" alt="Chantier R+1 — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p06.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Semelles de fondation" data-tag="Fondations" aria-label="Agrandir : Semelles de fondation">
+          <span class="rc__face rc__face--front"><img src="assets/img/p15.jpg" alt="Semelles de fondation — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p15.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Terrassement en pente" data-tag="Fondations" aria-label="Agrandir : Terrassement en pente">
+          <span class="rc__face rc__face--front"><img src="assets/img/p13.jpg" alt="Terrassement en pente — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p13.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Poteaux en béton armé" data-tag="Gros œuvre" aria-label="Agrandir : Poteaux en béton armé">
+          <span class="rc__face rc__face--front"><img src="assets/img/p21.jpg" alt="Poteaux en béton armé — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p21.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Ferraillage en hauteur" data-tag="Gros œuvre" aria-label="Agrandir : Ferraillage en hauteur">
+          <span class="rc__face rc__face--front"><img src="assets/img/p04.jpg" alt="Ferraillage en hauteur — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p04.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Poteaux et chaînages" data-tag="Gros œuvre" aria-label="Agrandir : Poteaux et chaînages">
+          <span class="rc__face rc__face--front"><img src="assets/img/p24.jpg" alt="Poteaux et chaînages — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p24.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Arcades en construction" data-tag="Gros œuvre" aria-label="Agrandir : Arcades en construction">
+          <span class="rc__face rc__face--front"><img src="assets/img/p27.jpg" alt="Arcades en construction — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p27.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="gros" data-title="Élévation des poteaux" data-tag="Gros œuvre" aria-label="Agrandir : Élévation des poteaux">
+          <span class="rc__face rc__face--front"><img src="assets/img/p22.jpg" alt="Élévation des poteaux — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p22.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="finitions" data-title="Finitions intérieures" data-tag="Finitions" aria-label="Agrandir : Finitions intérieures">
+          <span class="rc__face rc__face--front"><img src="assets/img/p16.jpg" alt="Finitions intérieures — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p16.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="finitions" data-title="Pose de carrelage" data-tag="Finitions" aria-label="Agrandir : Pose de carrelage">
+          <span class="rc__face rc__face--front"><img src="assets/img/p26.jpg" alt="Pose de carrelage — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p26.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="finitions" data-title="Carrelage marbré" data-tag="Finitions" aria-label="Agrandir : Carrelage marbré">
+          <span class="rc__face rc__face--front"><img src="assets/img/p08.jpg" alt="Carrelage marbré — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p08.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="finitions" data-title="Plan de travail maçonné" data-tag="Finitions" aria-label="Agrandir : Plan de travail maçonné">
+          <span class="rc__face rc__face--front"><img src="assets/img/p25.jpg" alt="Plan de travail maçonné — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/p25.jpg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="solaire" data-title="Panneaux solaires sur toiture" data-tag="Énergie solaire" aria-label="Agrandir : Panneaux solaires sur toiture">
+          <span class="rc__face rc__face--front"><img src="assets/img/solar-1.svg" alt="Panneaux solaires sur toiture — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/solar-1.svg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="solaire" data-title="Onduleur & batteries" data-tag="Énergie solaire" aria-label="Agrandir : Onduleur & batteries">
+          <span class="rc__face rc__face--front"><img src="assets/img/solar-2.svg" alt="Onduleur & batteries — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/solar-2.svg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+        <button type="button" class="rc__card" data-cat="solaire" data-title="Éclairage solaire autonome" data-tag="Énergie solaire" aria-label="Agrandir : Éclairage solaire autonome">
+          <span class="rc__face rc__face--front"><img src="assets/img/solar-3.svg" alt="Éclairage solaire autonome — chantier ETS Les Jeunes Bâtisseurs" loading="lazy" draggable="false"></span>
+          <span class="rc__face rc__face--back" aria-hidden="true"><img src="assets/img/solar-3.svg" alt="" loading="lazy" draggable="false"></span>
+        </button>
+      </div></div>
+      <div class="rc__bar">
+        <div class="rc__cap" aria-live="polite"><small></small><b></b></div>
+        <div class="rc__nav"><span class="rc__count"></span>
+          <button type="button" class="rc__btn rc__prev" aria-label="Photo précédente"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button type="button" class="rc__btn rc__next" aria-label="Photo suivante"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div>
+      </div>
+      <p class="rc__hint"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Glissez pour tourner · cliquez pour agrandir <svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></p>
+    </div></div></section>
 
 <section class="section cta" id="contact">
   <div class="cta__bg"><img src="assets/img/p20.jpg" alt="" data-parallax="30"></div>
@@ -79,7 +174,7 @@
       <span class="eyebrow" data-reveal>Contact</span>
       <h2 data-reveal style="--delay:80ms">Un projet en tête ?<br><em>Parlons-en.</em></h2>
       <p class="lead" data-reveal style="--delay:160ms">Décrivez-nous votre besoin : nous vous rappelons pour en discuter et préparer un devis adapté.</p>
-      <div class="hero__ctas" data-reveal style="--delay:240ms"><a class="btn" style="opacity:1;animation:none" href="contact.html">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="hero__ctas" data-reveal style="--delay:240ms"><a class="btn btn--neon " href="contact.html" ><span class="neon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="neon__core" aria-hidden="true"></span><span class="neon__label">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
     </div>
     <div class="contact-box" data-reveal="fade" style="--delay:200ms">
       <div class="row"><span class="ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>Téléphone</small><b>659 256 672</b></div></div>
@@ -101,9 +196,9 @@
       <div><h4>Services</h4><ul>
         <li><a href="index.html#services">Consultation</a></li><li><a href="index.html#services">Conception des plans</a></li>
         <li><a href="index.html#services">Travaux BTP</a></li><li><a href="index.html#services">Plomberie &amp; sanitaire</a></li>
-        <li><a href="index.html#services">Électricité</a></li><li><a href="index.html#services">Vidéosurveillance</a></li></ul></div>
+        <li><a href="index.html#services">Électricité</a></li><li><a href="index.html#services">Vidéosurveillance</a></li><li><a href="index.html#services">Énergie solaire</a></li></ul></div>
       <div><h4>Entreprise</h4><ul>
-        <li><a href="index.html#apropos">À propos</a></li><li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="index.html#apropos">À propos</a></li><li><a href="equipe.html">Notre équipe</a></li><li><a href="realisations.html">Réalisations</a></li>
         <li><a href="index.html#methode">Notre méthode</a></li><li><a href="contact.html">Demander un devis</a></li></ul></div>
       <div><h4>Contact</h4><ul>
         <li><a href="tel:+237659256672">659 256 672</a></li><li><a href="tel:+237697899793">697 899 793</a></li>

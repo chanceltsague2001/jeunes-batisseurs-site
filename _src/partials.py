@@ -20,16 +20,28 @@ ICONS = {
  'layers': '<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
  'route': '<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/>',
  'puzzle': '<path d="M4 7h4a2 2 0 1 1 4 0h4v4a2 2 0 1 1 0 4v4h-4a2 2 0 1 0-4 0H4v-4a2 2 0 1 0 0-4z"/>',
+ 'solar': '<circle cx="12" cy="7" r="3"/><path d="M12 1.5v1.2M6.8 3.4l.8.8M17.2 3.4l-.8.8M4.5 8.5h1.3M18.2 8.5h1.3"/><path d="M4 22l2.2-9h11.6L20 22z"/><path d="M5.1 17.5h13.8M9.5 13l-1 9M14.5 13l1 9"/>',
+ 'paint': '<rect x="3" y="3" width="15" height="6" rx="1.5"/><path d="M18 6h2.5v5H11v3"/><rect x="9.5" y="14" width="3" height="7.5" rx="1"/>',
+ 'roof': '<path d="M2 12 12 4l10 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/>',
+ 'user': '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>',
  'clock': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
 }
 def icon(name, cls=''):
     return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>'
 
+def neon(label, href='contact.html', cls='', tag='a', attrs=''):
+    """Bouton néon (adaptation du Neon Glow Button d'OriginKit, preset « base ») — réservé au bouton principal « Demander un devis »."""
+    rings = '<span class="neon" aria-hidden="true">' + '<i></i>'*6 + '</span>'
+    inner = f'{rings}<span class="neon__core" aria-hidden="true"></span><span class="neon__label">{label} {icon("arrow","arrow")}</span>'
+    if tag == 'button':
+        return f'<button class="btn btn--neon {cls}" {attrs}>{inner}</button>'
+    return f'<a class="btn btn--neon {cls}" href="{href}" {attrs}>{inner}</a>'
+
 PHONE1, PHONE2 = '659 256 672', '697 899 793'
 TEL1, WA = 'tel:+237659256672', 'https://wa.me/237659256672'
 
 def header(active='', solid=False):
-    links = [('index.html','Accueil'),('index.html#services','Services'),('realisations.html','Réalisations'),('index.html#apropos','À propos'),('contact.html','Contact')]
+    links = [('index.html','Accueil'),('index.html#services','Services'),('realisations.html','Réalisations'),('index.html#apropos','À propos'),('equipe.html','Équipe'),('contact.html','Contact')]
     nav = ''.join(f'<a href="{h}" class="{"active" if t==active else ""}">{t}</a>' for h,t in links)
     mob = ''.join(f'<a class="m-link" href="{h}">{t}<span>0{i+1}</span></a>' for i,(h,t) in enumerate(links))
     return f'''
@@ -42,7 +54,7 @@ def header(active='', solid=False):
     </a>
     <nav class="nav" aria-label="Navigation principale">{nav}</nav>
     <div style="display:flex;gap:12px;align-items:center">
-      <a class="btn desk" href="contact.html">Demander un devis {icon('arrow','arrow')}</a>
+      {neon('Demander un devis', cls='desk')}
       <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
@@ -50,7 +62,7 @@ def header(active='', solid=False):
 <div class="mobile-menu" role="dialog" aria-label="Menu">
   {mob}
   <div class="m-foot">
-    <a class="btn" href="contact.html">Demander un devis {icon('arrow','arrow')}</a>
+    {neon('Demander un devis')}
     <a class="btn btn--wa" href="{WA}">{icon('wa','arrow')} WhatsApp</a>
   </div>
 </div>'''
@@ -67,9 +79,9 @@ def footer():
       <div><h4>Services</h4><ul>
         <li><a href="index.html#services">Consultation</a></li><li><a href="index.html#services">Conception des plans</a></li>
         <li><a href="index.html#services">Travaux BTP</a></li><li><a href="index.html#services">Plomberie &amp; sanitaire</a></li>
-        <li><a href="index.html#services">Électricité</a></li><li><a href="index.html#services">Vidéosurveillance</a></li></ul></div>
+        <li><a href="index.html#services">Électricité</a></li><li><a href="index.html#services">Vidéosurveillance</a></li><li><a href="index.html#services">Énergie solaire</a></li></ul></div>
       <div><h4>Entreprise</h4><ul>
-        <li><a href="index.html#apropos">À propos</a></li><li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="index.html#apropos">À propos</a></li><li><a href="equipe.html">Notre équipe</a></li><li><a href="realisations.html">Réalisations</a></li>
         <li><a href="index.html#methode">Notre méthode</a></li><li><a href="contact.html">Demander un devis</a></li></ul></div>
       <div><h4>Contact</h4><ul>
         <li><a href="{TEL1}">{PHONE1}</a></li><li><a href="tel:+237697899793">{PHONE2}</a></li>
@@ -97,8 +109,8 @@ def page(title, desc, body, active='', solid=False):
 <meta property="og:image" content="assets/img/p10.jpg">
 <link rel="icon" href="assets/img/mark-color.png">
 <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add('js');setTimeout(function(){{document.querySelectorAll('[data-reveal]').forEach(function(e){{e.classList.add('is-in')}})}},4000)</script>
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){{document.querySelectorAll('[data-reveal]').forEach(function(e){{e.classList.add('is-in')}})}},4000)</script>
 </head>
 <body id="top">
 {header(active, solid)}

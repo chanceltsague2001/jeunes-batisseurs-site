@@ -13,3 +13,28 @@ lancer "python3 _src/build.py" pour régénérer les 3 pages (en-tête et pied d
 
 À confirmer avant la mise en ligne : numéro WhatsApp (659 256 672 par défaut), ville
 (Yaoundé), noms des projets de la galerie, envoi réel du formulaire (voir le PDF, page 26).
+
+GALERIE EN CARROUSEL ROND (version 2)
+-------------------------------------
+La galerie de l'accueil et de la page Réalisations est un carrousel rond en 3D, adapté du composant
+RoundCarousel d'OriginKit (preset « base ») et réécrit en JavaScript sans dépendance pour ce site.
+- Les photos tournent automatiquement, on peut les faire glisser (souris ou doigt), les boutons ‹ › et
+  les flèches du clavier passent d'une photo à l'autre, un clic ouvre la photo en grand.
+- Les filtres (Réalisations, Gros œuvre, Charpente, Finitions) reconstruisent l'anneau.
+- Réglages (taille, vitesse, sens, inclinaison, arrondi, assombrissement, perspective, sensibilité) :
+  attributs data-* de la balise .rc dans _src/build.py (fonction gallery_html), puis relancer le build.
+- Code : js/main.js (section 6) et css/style.css (bloc « Galerie — carrousel rond 3D » en fin de fichier).
+
+NOUVEAUTÉS (version 3)
+----------------------
+- Bouton néon (adapté du Neon Glow Button d'OriginKit) sur le bouton principal « Demander un devis »
+  (en-tête, grand bouton de l’accueil, menu mobile, bloc contact) et sur « Envoyer ma demande ». Code : fonction neon() dans
+  _src/partials.py, styles « Bouton néon » dans css/style.css.
+- Nouvelle page equipe.html (Notre équipe) : 7 chefs d'équipe. À COMPLÉTER : noms et photos individuelles
+  (liste TEAM dans _src/build.py ; « Photo à venir » s'affiche tant qu'il n'y a pas de photo).
+- Énergie solaire : 7e service, filtre « Énergie solaire » dans la galerie. Les 3 images solaires
+  (assets/img/solar-*.svg) sont des illustrations PROVISOIRES à remplacer par de vraies photos de chantier.
+- Compteurs animés sur une seule rangée (accueil + page équipe) : ils comptent de 1 jusqu’à la valeur au défilement.
+  VALEURS PROVISOIRES à confirmer : 120+ clients satisfaits, 85+ chantiers réalisés, 12 partenaires
+  (liste STATS dans _src/build.py). « 7 corps de métier » = nombre réel de services.
+- Vérifié sur téléphone (390 px), tablette (768 et 1024 px) et ordinateur (1440 px).

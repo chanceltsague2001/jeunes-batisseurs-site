@@ -10,8 +10,8 @@
 <meta property="og:image" content="assets/img/p10.jpg">
 <link rel="icon" href="assets/img/mark-color.png">
 <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('is-in')})},4000)</script>
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.querySelectorAll('[data-reveal]').forEach(function(e){e.classList.add('is-in')})},4000)</script>
 </head>
 <body id="top">
 
@@ -22,17 +22,17 @@
       <img src="assets/img/mark-white.png" alt="" width="58" height="44">
       <span class="txt"><b>LES JEUNES<br>BÂTISSEURS</b><small>CONCEPTIONS &amp; RÉALISATIONS</small></span>
     </a>
-    <nav class="nav" aria-label="Navigation principale"><a href="index.html" class="">Accueil</a><a href="index.html#services" class="">Services</a><a href="realisations.html" class="">Réalisations</a><a href="index.html#apropos" class="">À propos</a><a href="contact.html" class="active">Contact</a></nav>
+    <nav class="nav" aria-label="Navigation principale"><a href="index.html" class="">Accueil</a><a href="index.html#services" class="">Services</a><a href="realisations.html" class="">Réalisations</a><a href="index.html#apropos" class="">À propos</a><a href="equipe.html" class="">Équipe</a><a href="contact.html" class="active">Contact</a></nav>
     <div style="display:flex;gap:12px;align-items:center">
-      <a class="btn desk" href="contact.html">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--neon desk" href="contact.html" ><span class="neon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="neon__core" aria-hidden="true"></span><span class="neon__label">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
     </div>
   </div>
 </header>
 <div class="mobile-menu" role="dialog" aria-label="Menu">
-  <a class="m-link" href="index.html">Accueil<span>01</span></a><a class="m-link" href="index.html#services">Services<span>02</span></a><a class="m-link" href="realisations.html">Réalisations<span>03</span></a><a class="m-link" href="index.html#apropos">À propos<span>04</span></a><a class="m-link" href="contact.html">Contact<span>05</span></a>
+  <a class="m-link" href="index.html">Accueil<span>01</span></a><a class="m-link" href="index.html#services">Services<span>02</span></a><a class="m-link" href="realisations.html">Réalisations<span>03</span></a><a class="m-link" href="index.html#apropos">À propos<span>04</span></a><a class="m-link" href="equipe.html">Équipe<span>05</span></a><a class="m-link" href="contact.html">Contact<span>06</span></a>
   <div class="m-foot">
-    <a class="btn" href="contact.html">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn btn--neon " href="contact.html" ><span class="neon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="neon__core" aria-hidden="true"></span><span class="neon__label">Demander un devis <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     <a class="btn btn--wa" href="https://wa.me/237659256672"><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 7.7 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.8-.9-.8.8a4 4 0 0 1-2.3-2.3l.8-.8-.9-1.8L9.5 9"/></svg> WhatsApp</a>
   </div>
 </div>
@@ -57,13 +57,13 @@
       <div class="field"><label for="nom">Nom complet *</label><input id="nom" required autocomplete="name" placeholder="Ex. Jean Mbarga"></div>
       <div class="field"><label for="tel">Téléphone *</label><input id="tel" type="tel" required autocomplete="tel" placeholder="6XX XXX XXX"></div>
       <div class="field"><label for="mail">E-mail <i>(facultatif)</i></label><input id="mail" type="email" autocomplete="email" placeholder="vous@exemple.com"></div>
-      <div class="field"><label for="srv">Service souhaité *</label><select id="srv" required><option value="">Choisir un service</option><option>Consultation</option><option>Conception des plans</option><option>Travaux BTP</option><option>Plomberie & installation sanitaire</option><option>Électricité bâtiment & transport électrique</option><option>Caméras de surveillance</option></select></div>
+      <div class="field"><label for="srv">Service souhaité *</label><select id="srv" required><option value="">Choisir un service</option><option>Consultation</option><option>Conception des plans</option><option>Travaux BTP</option><option>Plomberie & installation sanitaire</option><option>Électricité bâtiment & transport électrique</option><option>Caméras de surveillance</option><option>Énergie solaire</option></select></div>
       <div class="field full"><label for="lieu">Lieu du projet *</label><input id="lieu" required placeholder="Quartier, ville"></div>
       <div class="field full"><label for="desc">Décrivez votre projet *</label><textarea id="desc" required placeholder="Type de travaux, surface, délais souhaités…"></textarea></div>
       <div class="field full"><label>Comment préférez-vous être contacté ?</label>
         <div class="radio-row"><label class="on"><input type="radio" name="pref" checked> Appel</label><label><input type="radio" name="pref"> WhatsApp</label><label><input type="radio" name="pref"> E-mail</label></div></div>
     </div>
-    <div class="submit"><small>Vos informations servent uniquement à répondre à votre demande.</small><button class="btn" type="submit">Envoyer ma demande <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+    <div class="submit"><small>Vos informations servent uniquement à répondre à votre demande.</small><button class="btn btn--neon " type="submit"><span class="neon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="neon__core" aria-hidden="true"></span><span class="neon__label">Envoyer ma demande <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></div>
     <div class="success" hidden><span class="chk"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Merci ! Votre demande a bien été envoyée. Nous vous recontactons très vite.</div>
   </form>
 </div></section>
@@ -79,9 +79,9 @@
       <div><h4>Services</h4><ul>
         <li><a href="index.html#services">Consultation</a></li><li><a href="index.html#services">Conception des plans</a></li>
         <li><a href="index.html#services">Travaux BTP</a></li><li><a href="index.html#services">Plomberie &amp; sanitaire</a></li>
-        <li><a href="index.html#services">Électricité</a></li><li><a href="index.html#services">Vidéosurveillance</a></li></ul></div>
+        <li><a href="index.html#services">Électricité</a></li><li><a href="index.html#services">Vidéosurveillance</a></li><li><a href="index.html#services">Énergie solaire</a></li></ul></div>
       <div><h4>Entreprise</h4><ul>
-        <li><a href="index.html#apropos">À propos</a></li><li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="index.html#apropos">À propos</a></li><li><a href="equipe.html">Notre équipe</a></li><li><a href="realisations.html">Réalisations</a></li>
         <li><a href="index.html#methode">Notre méthode</a></li><li><a href="contact.html">Demander un devis</a></li></ul></div>
       <div><h4>Contact</h4><ul>
         <li><a href="tel:+237659256672">659 256 672</a></li><li><a href="tel:+237697899793">697 899 793</a></li>
