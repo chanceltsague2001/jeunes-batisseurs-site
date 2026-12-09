@@ -96,6 +96,11 @@ def footer():
 <a class="wa-float" href="{WA}" aria-label="Nous écrire sur WhatsApp">{icon('wa')} WhatsApp</a>
 <div class="page-fade" aria-hidden="true"></div>'''
 
+# Numéro de version ajouté aux liens CSS/JS : il change à chaque build, ce qui oblige les navigateurs
+# à recharger les styles et scripts au lieu de garder une ancienne copie en cache.
+import time as _t
+VERSION = _t.strftime('%Y%m%d%H%M')
+
 def page(title, desc, body, active='', solid=False):
     return f'''<!doctype html>
 <html lang="fr">
@@ -109,7 +114,7 @@ def page(title, desc, body, active='', solid=False):
 <meta property="og:image" content="assets/img/p10.jpg">
 <link rel="icon" href="assets/img/mark-color.png">
 <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v={VERSION}">
 <script>document.documentElement.classList.add('js');setTimeout(function(){{document.querySelectorAll('[data-reveal]').forEach(function(e){{e.classList.add('is-in')}})}},4000)</script>
 </head>
 <body id="top">
@@ -118,6 +123,6 @@ def page(title, desc, body, active='', solid=False):
 {body}
 </main>
 {footer()}
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v={VERSION}" defer></script>
 </body>
 </html>'''
